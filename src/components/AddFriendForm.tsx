@@ -35,8 +35,8 @@ const AddFriendForm = ({ onAddFriend }: Props) => {
       onSubmit={handleSubmit}
       className="flex flex-col gap-4 rounded-2xl border border-orange-100 bg-orange-50/40 p-5"
     >
-      <label className="flex items-center gap-3 text-sm font-medium text-stone-600">
-        <span className="w-28">👫 Friend name</span>
+      <label className="flex flex-col gap-1.5 text-sm font-medium text-stone-600 sm:flex-row sm:items-center sm:gap-3">
+        <span className="sm:w-28">👫 Friend name</span>
         <input
           type="text"
           className={inputClass}
@@ -45,8 +45,8 @@ const AddFriendForm = ({ onAddFriend }: Props) => {
         />
       </label>
 
-      <label className="flex items-center gap-3 text-sm font-medium text-stone-600">
-        <span className="w-28">🌄 Image URL</span>
+      <label className="flex flex-col gap-1.5 text-sm font-medium text-stone-600 sm:flex-row sm:items-center sm:gap-3">
+        <span className="sm:w-28">🌄 Image URL</span>
         <input
           type="text"
           className={inputClass}

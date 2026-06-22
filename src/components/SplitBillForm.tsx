@@ -40,8 +40,8 @@ const SplitBillForm = ({ selectedFriend, onSplitBill }: Props) => {
         Split a bill with {selectedFriend.name}
       </h2>
 
-      <label className="flex items-center gap-3 text-sm font-medium text-stone-600">
-        <span className="w-44">💰 Bill value</span>
+      <label className="flex flex-col gap-1.5 text-sm font-medium text-stone-600 sm:flex-row sm:items-center sm:gap-3">
+        <span className="sm:w-44">💰 Bill value</span>
         <input
           type="number"
           min={0}
@@ -52,8 +52,8 @@ const SplitBillForm = ({ selectedFriend, onSplitBill }: Props) => {
         />
       </label>
 
-      <label className="flex items-center gap-3 text-sm font-medium text-stone-600">
-        <span className="w-44">🧍 Your expense</span>
+      <label className="flex flex-col gap-1.5 text-sm font-medium text-stone-600 sm:flex-row sm:items-center sm:gap-3">
+        <span className="sm:w-44">🧍 Your expense</span>
         <input
           type="number"
           min={0}
@@ -68,13 +68,13 @@ const SplitBillForm = ({ selectedFriend, onSplitBill }: Props) => {
         />
       </label>
 
-      <label className="flex items-center gap-3 text-sm font-medium text-stone-600">
-        <span className="w-44">👬 {selectedFriend.name}'s expense</span>
+      <label className="flex flex-col gap-1.5 text-sm font-medium text-stone-600 sm:flex-row sm:items-center sm:gap-3">
+        <span className="sm:w-44">👬 {selectedFriend.name}'s expense</span>
         <input type="number" disabled className={inputClass} value={paidByFriend} />
       </label>
 
-      <label className="flex items-center gap-3 text-sm font-medium text-stone-600">
-        <span className="w-44">🤑 Who is paying the bill?</span>
+      <label className="flex flex-col gap-1.5 text-sm font-medium text-stone-600 sm:flex-row sm:items-center sm:gap-3">
+        <span className="sm:w-44">🤑 Who is paying the bill?</span>
         <select
           className={inputClass}
           value={whoIsPaying}

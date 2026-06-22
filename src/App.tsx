@@ -40,17 +40,17 @@ const App = () => {
   };
 
   return (
-    <main className="min-h-screen bg-linear-to-br from-[#f4ddc7] via-[#f1d3bb] to-[#ecc6a8] px-4 py-12">
+    <main className="min-h-screen bg-linear-to-br from-[#f4ddc7] via-[#f1d3bb] to-[#ecc6a8] px-4 py-8 sm:py-12">
       <div className="mx-auto max-w-5xl">
-        <header className="mb-10 text-center">
-          <h1 className="text-3xl font-bold text-stone-700">🍕 Eat &apos;n Split</h1>
+        <header className="mb-8 text-center sm:mb-10">
+          <h1 className="text-2xl font-bold text-stone-700 sm:text-3xl">🍕 Eat &apos;n Split</h1>
           <p className="mt-2 text-sm text-stone-500">
             Track shared meals and settle up with friends.
           </p>
         </header>
 
-        <div className="grid items-start gap-8 md:grid-cols-2">
-          <section className="flex flex-col gap-4 rounded-3xl bg-[#fdf9f1]/80 p-6 shadow-sm ring-1 ring-stone-200/70">
+        <div className="grid items-start gap-6 md:grid-cols-2 md:gap-8">
+          <section className="flex flex-col gap-4 rounded-3xl bg-[#fdf9f1]/80 p-4 shadow-sm ring-1 ring-stone-200/70 sm:p-6">
             <FriendsList
               friends={friends}
               onSelection={handleSelection}
